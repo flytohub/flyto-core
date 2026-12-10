@@ -25,6 +25,35 @@
           "category": "utility"
         }
       ]
+    },
+    {
+      "name": "flyto-plugin-floo",
+      "version": "0.1.0",
+      "description": "Floo sandbox code-execution modules: run Python and shell commands in isolated Floo micro-VMs",
+      "author": "Floo",
+      "homepage": "https://getfloo.com/sandboxes",
+      "repository": "https://github.com/flytohub/flyto-core/tree/main/plugins/flyto-plugin-floo",
+      "license": "MIT",
+      "categories": ["sandbox", "utility"],
+      "keywords": ["floo", "sandbox", "code-execution", "python", "shell"],
+      "icon": "Terminal",
+      "downloads": 0,
+      "pypi_name": "flyto-plugin-floo",
+      "min_flyto_version": "2.17.0",
+      "modules": [
+        {
+          "module_id": "floo.execute_python",
+          "label": "Floo Execute Python",
+          "description": "Execute Python code in an isolated Floo sandbox",
+          "category": "sandbox"
+        },
+        {
+          "module_id": "floo.execute_shell",
+          "label": "Floo Execute Shell",
+          "description": "Execute a shell command in an isolated Floo sandbox",
+          "category": "sandbox"
+        }
+      ]
     }
   ]
 }
