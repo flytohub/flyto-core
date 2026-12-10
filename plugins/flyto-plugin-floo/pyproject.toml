@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flyto-plugin-floo"
+version = "0.1.0"
+description = "Floo sandbox code-execution modules for flyto"
+license = {text = "MIT"}
+authors = [
+    {name = "Floo"}
+]
+keywords = ["flyto", "plugin", "floo", "sandbox", "code-execution"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "flyto-core>=2.17.0",
+    "floo-sandbox>=0.2.0",
+]
+
+[project.urls]
+Homepage = "https://getfloo.com/sandboxes"
+Repository = "https://github.com/flytohub/flyto-core/tree/main/plugins/flyto-plugin-floo"
+
+# This entry point is how flyto discovers your modules.
+# When users run `pip install flyto-plugin-floo`, flyto-core
+# automatically finds and loads your modules.
+[project.entry-points."flyto.modules"]
+floo = "flyto_plugin_floo.modules:register_all"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.yaml", "*.yml"]
